@@ -1,0 +1,21 @@
+ID,Requirement,Description,Priority,Pain points
+FR-01,Role-based login,"Users sign in with college credentials; alumni sign in with registered email + OTP. Roles: student, alumni, faculty advisor, HOD, LOR faculty, office staff, admin.",Must,PP3
+FR-02,Auto-filled student profile,"Name, registration number, department, year and faculty advisor are read from student records and shown read-only on every request.",Must,PP5
+FR-03,Create request by document type,"Student chooses transcript, bonafide certificate, LOR or leave; the form shows only the fields that type needs.",Must,PP3
+FR-04,Validation at submission,"Mandatory fields, date ranges and the registration number are checked before submission, with clear error messages.",Must,PP5
+FR-05,Proof upload,"Up to 3 files (PDF, JPG, PNG; max 5 MB each) attached to a request and viewable by every approver. For leave with a medical reason (illness, surgery, medical check-up or accident) a medical certificate is mandatory; the leave length follows the doctor's prescription, and the faculty advisor can send the request back if the proof is not strong enough.",Must,PP7
+FR-06,Configurable approval chains,Each document type has an ordered approval chain (e.g. advisor -> HOD -> issuer) maintained by the admin.,Must,PP1
+FR-07,Approver inbox and actions,"Approvers see pending requests with proofs and can approve, send back with a comment, or reject, from phone or desktop.",Must,"PP1, PP7"
+FR-08,Edit and resubmit,A sent-back request is edited and resubmitted by the student; it returns to the approver who sent it back and earlier approvals are kept.,Must,"PP3, PP5"
+FR-09,"Reminders, delegation and escalation","Approvers can nominate an alternate for a date range; when the HOD is on leave, the Assistant HOD (AHOD) approves by default. Pending items trigger a reminder after 24 h and escalate after 48 h.",Should,"PP1, PP2"
+FR-10,Parent confirmation for leave,Parent receives an SMS/email link to confirm or decline a leave request without logging in; the advisor can also record a phone confirmation.,Should,PP8
+FR-11,LOR routing and delivery choice,"Student selects the LOR faculty and chooses delivery: to the student, or directly to the receiving university (email address given). After advisor and HOD approval the faculty receives the request and uploads the signed letter, which is delivered as chosen.",Must,PP9
+FR-12,Online payment with automatic verification,"Fee-bearing documents are paid by UPI, net banking or card; the payment gateway confirms the payment and a receipt is generated.",Must,PP6
+FR-13,Document generation and digital signature,"Bonafide certificates and transcripts are generated from templates with student details and a reference number, then digitally signed.",Must,PP4
+FR-14,Delivery and pickup alert,"Signed PDFs are downloadable and emailed; when a hard copy is needed, the student gets a pickup alert with the ready date.",Must,"PP3, PP4"
+FR-15,Status tracker,"Each request shows a timeline of steps, the current step, the person responsible and the expected completion date.",Must,PP2
+FR-16,Notifications,"Email/SMS at submission, each approval, send-back, ready-for-download/pickup and overdue events.",Must,PP2
+FR-17,Staff dashboard,"Office staff and HOD see pending and overdue requests by document type and age, with filters.",Should,PP4
+FR-18,Audit trail,"Every action is recorded with user, role, time and comment, and can be exported.",Should,PP10
+FR-19,Turnaround reports,Monthly volume and average time per document type and per approval step.,Could,PP10
+FR-20,Admin configuration,"Admin can add document types, form fields, approval chains, fees, templates and SLAs without code changes.",Should,PP1

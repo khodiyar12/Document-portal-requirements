@@ -1,0 +1,13 @@
+Stakeholder,Role in the portal,Key needs,Influence,Interest,Engagement
+Student,"Raises requests, uploads proof, pays, tracks","Fewer trips, clear status, fast turnaround",Low,High,Keep informed; involve in testing
+Alumni,"Requests transcripts, bonafides and LORs",Remote access from another city or country,Low,High,Keep informed; involve in testing
+Faculty advisor,"First approver (bonafide, LOR, leave); verifies leave with parents",Quick review on a phone; proofs visible; simple parent confirmation,Medium,High,Involve in wireframe reviews and testing
+HOD,Approver for all four document types,Approve from anywhere; batch view; fewer interruptions,High,Medium,"Keep satisfied: short demos, one-page summaries"
+Assistant HOD (AHOD),Approves on the HOD's behalf when the HOD is on leave,Clear view of delegated requests; no duplicate approvals,Medium,Medium,Keep informed; include in approver training
+LOR faculty,Writes and signs LORs,Requests arrive with student details and proof; easy upload,Medium,Medium,Monitor; consult on the LOR step
+CoE office,Issues transcripts,"Complete, validated requests; automatic payment check",High,High,Manage closely: detailed requirement workshops
+Department office,Issues bonafide certificates (no fee),Standard templates; digital signature,Medium,Medium,Monitor; consult on templates
+Parents / guardians,Confirm leave requests,"Simple, trustworthy confirmation",Low,Medium,Keep informed
+Accounts,Receives fees,Automatic reconciliation,Medium,Low,Monitor
+IT admin,Runs the portal,"Secure, maintainable; user and role management",Medium,Medium,Monitor; consult on integration
+Principal / Management,Sponsor; approves budget,"Efficiency, reputation, DPDP Act compliance",High,Medium,Keep satisfied: sign-off on scope and budget

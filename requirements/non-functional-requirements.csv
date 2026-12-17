@@ -1,0 +1,11 @@
+ID,Category,Requirement
+NFR-01,Usability,Mobile-responsive web app. A student can submit a request in under 5 minutes; an approver can approve in 3 taps or fewer on a phone.
+NFR-02,Performance,Pages load in under 3 seconds on a 4G connection; supports at least 300 concurrent users during peak periods (assumption).
+NFR-03,Availability,99% availability during college working hours; planned maintenance outside working hours with advance notice.
+NFR-04,Security,HTTPS everywhere; role-based access control; OTP for alumni; uploaded files scanned for malware; sessions time out after 30 minutes of inactivity.
+NFR-05,Data privacy,"Complies with India's Digital Personal Data Protection Act, 2023: privacy notice at sign-in, only necessary data collected, parent contact used only for leave confirmation, uploaded proofs (including medical certificates) deleted once the student graduates."
+NFR-06,Auditability,"Audit logs cannot be edited and are kept until the student graduates, in line with current college practice for records."
+NFR-07,Accessibility,"Meets WCAG 2.1 AA basics: keyboard navigation, readable contrast, labels on every form field."
+NFR-08,Integration,Read-only access to student records; payment gateway with server-side confirmation; SMS and email provider APIs.
+NFR-09,Maintainability,New document types and approval chains are configured by an admin without code changes.
+NFR-10,Language,English interface; Hindi or a regional language is a Could-have for a later release.
